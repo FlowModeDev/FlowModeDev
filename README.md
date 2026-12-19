@@ -10,7 +10,7 @@
 
 I build software with a team of AI agents that I designed and run myself. I set the product, the architecture and the rules; the agents write the code and the tests and do the research, and nothing reaches production without my approval.
 
-**Portfolio:** [flowmodedev.github.io](https://flowmodedev.github.io/) · **Sites:** [mesterweb.ro](https://mesterweb.ro) · [codulzilei.ro](https://codulzilei.ro) · [orbitalmission.app](https://orbitalmission.app) · **Mail:** [balanmihai724@gmail.com](mailto:balanmihai724@gmail.com)
+**Portfolio:** [flowmodedev.github.io](https://flowmodedev.github.io/) · **[LinkedIn](https://www.linkedin.com/in/mihai-balan-dev/)** · **Sites:** [mesterweb.ro](https://mesterweb.ro) · [codulzilei.ro](https://codulzilei.ro) · [orbitalmission.app](https://orbitalmission.app) · **Mail:** [balanmihai724@gmail.com](mailto:balanmihai724@gmail.com)
 
 <a href="https://flowmodedev.github.io/"><img src="assets/preview.png" width="100%" alt="The portfolio in a browser window, in light mode, and on a phone, in dark mode"></a>
 
