@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 388" width="840" height="388" role="img" aria-label="How the studio works: Me (product, architecture, rules and approvals) → Lead agent (proposes the day’s plan and dispatches the approved tasks (QUEUE)) → AI workers (one per project, up to 4 at once; a REPORT of at most 8 lines) → Checks (tests, a preview deploy and, when needed, an independent reviewer (OpenAI Codex)) → My gate (deploy-prod: pinned commit, live check (sha256 or smoke test), rollback ID logged) → Production (the live sites; the Orbital releases, signed and published by me)." font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace">
+<style>
+.in{animation:in .5s ease both}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.col{transform-box:fill-box;transform-origin:center bottom;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes in{from{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{transform:scaleY(0)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.in,.bar,.col,.cur{animation:none}}
+</style>
+<rect x=".5" y=".5" width="839" height="387" rx="12" fill="#0b0c0d" stroke="#3a4249"/>
+<path d="M.5 38.5H839.5" stroke="#262c31"/>
+<circle cx="24" cy="19.5" r="5.5" fill="#e8251a"/><circle cx="43" cy="19.5" r="5.5" fill="#3a4249"/><circle cx="62" cy="19.5" r="5.5" fill="#3a4249"/>
+<text x="420" y="24" font-size="12.5" fill="#a9b1b8" font-weight="400" text-anchor="middle">mihai@studio: ~/hub</text>
+<g class="in" style="animation-delay:0s"><text x="30" y="68" font-size="13.5" fill="#e8251a" font-weight="700" text-anchor="start">$</text><text x="48" y="68" font-size="13.5" fill="#f2f4f5" font-weight="400" text-anchor="start">studio --how</text></g>
+<g class="in" style="animation-delay:0.15s"><rect x="30" y="96" width="242.667" height="118" rx="10" fill="#171b1f"/><text x="44" y="123" font-size="14.5" fill="#f2f4f5" font-weight="700" text-anchor="start">1  Me</text><text x="44" y="148" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">product, architecture, rules</text><text x="44" y="164.5" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">and approvals</text></g>
+<path d="M280.667 149l6 6l-6 6" fill="none" stroke="#e8251a" stroke-width="2"/>
+<g class="in" style="animation-delay:0.27s"><rect x="298.667" y="96" width="242.667" height="118" rx="10" fill="#171b1f"/><text x="312.667" y="123" font-size="14.5" fill="#f2f4f5" font-weight="700" text-anchor="start">2  Lead agent</text><text x="312.667" y="148" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">proposes the day’s plan and</text><text x="312.667" y="164.5" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">dispatches the approved tasks</text><text x="312.667" y="181" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">(QUEUE)</text></g>
+<path d="M549.333 149l6 6l-6 6" fill="none" stroke="#e8251a" stroke-width="2"/>
+<g class="in" style="animation-delay:0.39s"><rect x="567.333" y="96" width="242.667" height="118" rx="10" fill="#171b1f"/><text x="581.333" y="123" font-size="14.5" fill="#f2f4f5" font-weight="700" text-anchor="start">3  AI workers</text><text x="581.333" y="148" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">one per project, up to 4 at</text><text x="581.333" y="164.5" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">once; a REPORT of at most 8</text><text x="581.333" y="181" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">lines</text></g>
+<path d="M688.667 217V227H151.333V237" fill="none" stroke="#e8251a" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<g class="in" style="animation-delay:0.51s"><rect x="30" y="240" width="242.667" height="118" rx="10" fill="#171b1f"/><text x="44" y="267" font-size="14.5" fill="#f2f4f5" font-weight="700" text-anchor="start">4  Checks</text><text x="44" y="292" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">tests, a preview deploy and,</text><text x="44" y="308.5" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">when needed, an independent</text><text x="44" y="325" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">reviewer (OpenAI Codex)</text></g>
+<path d="M280.667 293l6 6l-6 6" fill="none" stroke="#e8251a" stroke-width="2"/>
+<g class="in" style="animation-delay:0.63s"><rect x="298.667" y="240" width="242.667" height="118" rx="10" fill="#e8251a"/><text x="312.667" y="267" font-size="14.5" fill="#fff" font-weight="700" text-anchor="start">5  My gate</text><text x="312.667" y="292" font-size="12" fill="#fff" font-weight="400" text-anchor="start">deploy-prod: pinned commit,</text><text x="312.667" y="308.5" font-size="12" fill="#fff" font-weight="400" text-anchor="start">live check (sha256 or smoke</text><text x="312.667" y="325" font-size="12" fill="#fff" font-weight="400" text-anchor="start">test), rollback ID logged</text></g>
+<path d="M549.333 293l6 6l-6 6" fill="none" stroke="#e8251a" stroke-width="2"/>
+<g class="in" style="animation-delay:0.75s"><rect x="567.333" y="240" width="242.667" height="118" rx="10" fill="#171b1f"/><text x="581.333" y="267" font-size="14.5" fill="#f2f4f5" font-weight="700" text-anchor="start">6  Production</text><text x="581.333" y="292" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">the live sites; the Orbital</text><text x="581.333" y="308.5" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">releases, signed and</text><text x="581.333" y="325" font-size="12" fill="#a9b1b8" font-weight="400" text-anchor="start">published by me</text></g>
+</svg>
